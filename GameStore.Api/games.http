@@ -1,0 +1,37 @@
+GET http://localhost:5233/games
+
+###
+
+GET http://localhost:5233/games/1
+
+###
+
+POST http://localhost:5233/games
+Content-Type: application/json
+
+{
+    "name": "test",
+    "genreId": 3,
+    "price": 90,
+    "releaseDate": "2022-04-12"
+}
+
+###
+
+PUT http://localhost:5233/games/2
+Content-Type: application/json
+
+{
+    "name": "arena war",
+    "genreId": 1,
+    "price": 30,
+    "releaseDate": "2012-04-12"
+}
+
+###
+
+DELETE http://localhost:5233/games/3
+
+###
+
+GET http://localhost:5233/genres
